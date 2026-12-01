@@ -1,0 +1,254 @@
+[
+  {
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "👩‍🏫 Slides",
+    "section": "",
+    "text": "🔍 View full-size"
+  },
+  {
+    "objectID": "set-up.html",
+    "href": "set-up.html",
+    "title": "👩‍💻 Set up",
+    "section": "",
+    "text": "You do not need anything install on your computer to take part in this workshop.\nThere are some interactive sections which can completed in binder.\n  \nYou may need to wait a few moments for it to load. There are two exercise folders with quarto files for you to try editing and rendering.\nThanks to the Binder project and {holepunch} package. My set-up files for binder are on GitHub."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "👋 Welcome",
+    "section": "",
+    "text": "Meet Maria, a public health analyst who produces monthly NHS workforce reports. She crunches data in Excel, writes reports in Word, and spends hours formatting tables and charts. When the data changes or her manager requests a new region, she has to start over again.\nIn this hands-on workshop, we’ll show how Quarto and parameterised, template-based reporting can transform workflows like Maria’s. Participants will see how analysts can interweave text and code to produce reproducible, automated reports that are easier to update, reduce mistakes, and free up time for insight and decision-making.\nThrough a short practical exercise, managers will get a glimpse of the technology, see its benefits in action, and understand how investing in reproducible reporting can improve efficiency, consistency, and the impact of analytical work across health and care teams."
+  },
+  {
+    "objectID": "index.html#workshop-outline",
+    "href": "index.html#workshop-outline",
+    "title": "👋 Welcome",
+    "section": "",
+    "text": "Meet Maria, a public health analyst who produces monthly NHS workforce reports. She crunches data in Excel, writes reports in Word, and spends hours formatting tables and charts. When the data changes or her manager requests a new region, she has to start over again.\nIn this hands-on workshop, we’ll show how Quarto and parameterised, template-based reporting can transform workflows like Maria’s. Participants will see how analysts can interweave text and code to produce reproducible, automated reports that are easier to update, reduce mistakes, and free up time for insight and decision-making.\nThrough a short practical exercise, managers will get a glimpse of the technology, see its benefits in action, and understand how investing in reproducible reporting can improve efficiency, consistency, and the impact of analytical work across health and care teams."
+  },
+  {
+    "objectID": "index.html#learning-objectives",
+    "href": "index.html#learning-objectives",
+    "title": "👋 Welcome",
+    "section": "Learning Objectives",
+    "text": "Learning Objectives\nBy the end of the session, attendees will\n\nunderstand the benefits of Quarto\nhave an understanding of if Quarto could help their team\nhave built their own basic report"
+  },
+  {
+    "objectID": "index.html#prerequisites",
+    "href": "index.html#prerequisites",
+    "title": "👋 Welcome",
+    "section": "Prerequisites",
+    "text": "Prerequisites\nThis workshop is aimed at managers. No prior coding or Quarto experience necessary at all."
+  },
+  {
+    "objectID": "faqs.html",
+    "href": "faqs.html",
+    "title": "❓ FAQs",
+    "section": "",
+    "text": "A HTML file is just a file. They’re extremely portable and can be opened anywhere. All that your users need is a web browser, there’s no dependency on Word, Adobe Reader, or any specific programme. You can put them on SharePoint, host them on a website or just share them the same way you would share any file.\nHTML files are also great for interactive content. HTML files lets you include:\n\ninteractive plots,\nfilterable, sortable tables\nzoomable maps\nany other HTML widgets\n\n\n\n\nSome users find them weird. HTML dashboards just aren’t as common as PDF or Word documents. So people don’t understand that a HTML file doesn’t mean it’s online.\nThere also isn’t an easy way to suggest edits in a HTML file. You can’t track changes or highlight text easily directly in the HTML file which makes it less good for quick feedback."
+  },
+  {
+    "objectID": "faqs.html#what-are-the-pros-and-cons-of-using-.html-as-a-dashboardreport-format",
+    "href": "faqs.html#what-are-the-pros-and-cons-of-using-.html-as-a-dashboardreport-format",
+    "title": "❓ FAQs",
+    "section": "",
+    "text": "A HTML file is just a file. They’re extremely portable and can be opened anywhere. All that your users need is a web browser, there’s no dependency on Word, Adobe Reader, or any specific programme. You can put them on SharePoint, host them on a website or just share them the same way you would share any file.\nHTML files are also great for interactive content. HTML files lets you include:\n\ninteractive plots,\nfilterable, sortable tables\nzoomable maps\nany other HTML widgets\n\n\n\n\nSome users find them weird. HTML dashboards just aren’t as common as PDF or Word documents. So people don’t understand that a HTML file doesn’t mean it’s online.\nThere also isn’t an easy way to suggest edits in a HTML file. You can’t track changes or highlight text easily directly in the HTML file which makes it less good for quick feedback."
+  },
+  {
+    "objectID": "faqs.html#how-do-i-hide-code-in-my-quarto-reports",
+    "href": "faqs.html#how-do-i-hide-code-in-my-quarto-reports",
+    "title": "❓ FAQs",
+    "section": "How do I hide code in my Quarto reports?",
+    "text": "How do I hide code in my Quarto reports?\nBy default, Quarto shows code and it’s output. If you only want the output (e.g., a plot or table), you have two options:\nHide code for a single chunk\n```{r}\n#| echo: false\nplot(cars)\n```\nOr it you can hide code for the whole document by default by adding this to your YAML header:\n---\nexecute:\n    echo: false\n---\n\n\n\n\n\n\nTip\n\n\n\n📚 Learn more about code chunk execution options"
+  },
+  {
+    "objectID": "faqs.html#how-do-i-add-alt-text-to-my-plots",
+    "href": "faqs.html#how-do-i-add-alt-text-to-my-plots",
+    "title": "❓ FAQs",
+    "section": "How do I add alt text to my plots?",
+    "text": "How do I add alt text to my plots?\nAlt text is essential for accessibility. You can define it with the fig-alt chunk option:\n```{r}\n#| fig-alt: \"A scatterplot showing car speed (4–25 mph) on the x-axis and stopping distance (2–120 ft) on the y-axis. Points trend upward, indicating that higher speeds are associated with longer stopping distances. The relationship is roughly linear but with increasing spread at higher speeds.\"\nplot(cars)\n```\n\n\n\n\n\n\nTip\n\n\n\n📚 Tips for writing alt text"
+  },
+  {
+    "objectID": "faqs.html#im-moving-from-rmarkdown-to-quarto---what-are-the-key-differences",
+    "href": "faqs.html#im-moving-from-rmarkdown-to-quarto---what-are-the-key-differences",
+    "title": "❓ FAQs",
+    "section": "I’m moving from RMarkdown to Quarto - what are the key differences?",
+    "text": "I’m moving from RMarkdown to Quarto - what are the key differences?\n\nR Markdown uses .Rmd files, Quarto uses .qmd\nR Markdown relies on the {knitr} and {rmarkdown} R packages, Quarto has its own engine and command-line tool you need to install\n\nRMarkdown was built for R users. Quarto is language agnostic (R, Python, Julia, Observable)\n\nOne of the main practical differences for users is the define global chunk options. In R Markdown, you have to include a set up code chunk at the top of your document.\n\n```{r}\nknitr::opts_chunk$set(echo = FALSE)\n```\n\nIn Quarto, you specify your document-wide options in the YAML at the start of the document. Much neater!1\n---\ntitle: \"Title\"\nformat: html\nexecute:\n  echo: false\n---\n\n\n\n\n\n\nTip\n\n\n\n📚 Learn more about the differences between RMarkdown and Quarto"
+  },
+  {
+    "objectID": "faqs.html#how-do-i-brand-my-quarto-reports",
+    "href": "faqs.html#how-do-i-brand-my-quarto-reports",
+    "title": "❓ FAQs",
+    "section": "How do I brand my Quarto reports?",
+    "text": "How do I brand my Quarto reports?\nThe way you style and brand your report depends on the format:\nHTML → CSS / SASS\nformat:\n  html:\n    theme: styles.css\nPDF → LaTeX template\nformat:\n  pdf:\n    template: mytemplate.tex\nWord → Word reference document\nformat:\n  docx:\n    reference-doc: template.docx\n\n\n\n\n\n\nTip\n\n\n\n📚 Learn more about themeing Quarto documents\n\n\nYou can also use brand.yml. Posit created a unified branding tool that lets you set basic colours and fonts consistently across Quarto, Shiny, and ggplot2."
+  },
+  {
+    "objectID": "faqs.html#can-i-loop-over-parameters-to-generate-multiple-reports",
+    "href": "faqs.html#can-i-loop-over-parameters-to-generate-multiple-reports",
+    "title": "❓ FAQs",
+    "section": "Can I loop over parameters to generate multiple reports?",
+    "text": "Can I loop over parameters to generate multiple reports?\nYes! Here’s a minimal example that usese the {quarto} R package to programmatically render multiple reports.\n\ndata(diamonds, package = \"ggplot2\")\ncuts &lt;- unique(diamonds$cut) # Parameter in your report\n\n# Build report instructions\nreports &lt;- tibble::tibble(\n  input = \"diamonds.qmd\",\n  output_file = stringr::str_glue(\"{cuts}.html\"),\n  execute_params = purrr::map(cuts, ~ list(cut = .x))\n)\n\n# Render all reports\npurrr::pwalk(\n  reports,\n  ~ quarto::quarto_render(input = ..1, output_file = ..2, execute_params = ..3)\n)\n\nYou could also write some bash script if you wanted to use the Quarto CLI instead of R.\n\n\n\n\n\n\nTip\n\n\n\n📚 Learn more about parameterised reports"
+  },
+  {
+    "objectID": "faqs.html#footnotes",
+    "href": "faqs.html#footnotes",
+    "title": "❓ FAQs",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nAnd easier to remember!↩︎"
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "📚 Resources",
+    "section": "",
+    "text": "Hello Quarto: conference talk on YouTube\nDownload Quarto\nQuarto tutorials"
+  },
+  {
+    "objectID": "slides/index.html#meet-maria",
+    "href": "slides/index.html#meet-maria",
+    "title": "Quarto for managers",
+    "section": "Meet Maria",
+    "text": "Meet Maria\n\n\n\nPublic Health analyst\nDelivers monthly reports on NHS Workforce statistics\nUses Excel & R to analyse data\nUses Word to write branded reports"
+  },
+  {
+    "objectID": "slides/index.html#monthly-reports",
+    "href": "slides/index.html#monthly-reports",
+    "title": "Quarto for managers",
+    "section": "Monthly Reports",
+    "text": "Monthly Reports"
+  },
+  {
+    "objectID": "slides/index.html#monthly-reports-1",
+    "href": "slides/index.html#monthly-reports-1",
+    "title": "Quarto for managers",
+    "section": "Monthly Reports",
+    "text": "Monthly Reports"
+  },
+  {
+    "objectID": "slides/index.html#monthly-reports-2",
+    "href": "slides/index.html#monthly-reports-2",
+    "title": "Quarto for managers",
+    "section": "Monthly Reports",
+    "text": "Monthly Reports"
+  },
+  {
+    "objectID": "slides/index.html#monthly-reports-3",
+    "href": "slides/index.html#monthly-reports-3",
+    "title": "Quarto for managers",
+    "section": "Monthly Reports",
+    "text": "Monthly Reports"
+  },
+  {
+    "objectID": "slides/index.html#back-to-square-one",
+    "href": "slides/index.html#back-to-square-one",
+    "title": "Quarto for managers",
+    "section": "Back to square one",
+    "text": "Back to square one\n\nThe data was wrong — can you re-run the analysis?\nYour manager loves it — can you do it for another region?\nNext month — do it all again."
+  },
+  {
+    "objectID": "slides/index.html#what-is-quarto",
+    "href": "slides/index.html#what-is-quarto",
+    "title": "Quarto for managers",
+    "section": "What is quarto?",
+    "text": "What is quarto?\n\n\nAn open-source scientific and technical publishing system"
+  },
+  {
+    "objectID": "slides/index.html#section",
+    "href": "slides/index.html#section",
+    "title": "Quarto for managers",
+    "section": "",
+    "text": "Artwork from “Hello, Quarto” keynote by Julia Lowndes and Mine Çetinkaya-Rundel, presented at RStudio Conference 2022. Illustrated by Allison Horst."
+  },
+  {
+    "objectID": "slides/index.html#demo-creating-a-new-report",
+    "href": "slides/index.html#demo-creating-a-new-report",
+    "title": "Quarto for managers",
+    "section": "👀 Demo: Creating a new report",
+    "text": "👀 Demo: Creating a new report"
+  },
+  {
+    "objectID": "slides/index.html#your-turn-new-report",
+    "href": "slides/index.html#your-turn-new-report",
+    "title": "Quarto for managers",
+    "section": "👩‍💻 Your turn: New report",
+    "text": "👩‍💻 Your turn: New report\n\nOpen binder   \nFile ➡️ New File ➡️ Quarto Document\nEnter Title & Author\nLeave HTML selected\nClick Create\nClick Render Document (you’ll be prompted to save first)\nTry changing some text and then re-rendering with Render Document"
+  },
+  {
+    "objectID": "slides/index.html#demo-simple-plot-and-text",
+    "href": "slides/index.html#demo-simple-plot-and-text",
+    "title": "Quarto for managers",
+    "section": "👀 Demo: Simple plot and text",
+    "text": "👀 Demo: Simple plot and text"
+  },
+  {
+    "objectID": "slides/index.html#your-turn-new-report-1",
+    "href": "slides/index.html#your-turn-new-report-1",
+    "title": "Quarto for managers",
+    "section": "👩‍💻 Your turn: New report",
+    "text": "👩‍💻 Your turn: New report\n\nOpen binder   \nOpen exercise-2/simple.qmd\nClick Render\nChange blue to red and re-render\nChange the filter to &gt; 2024-12-31 and re-render"
+  },
+  {
+    "objectID": "slides/index.html#example-report",
+    "href": "slides/index.html#example-report",
+    "title": "Quarto for managers",
+    "section": "Example report",
+    "text": "Example report"
+  },
+  {
+    "objectID": "slides/index.html#template-based-reports",
+    "href": "slides/index.html#template-based-reports",
+    "title": "Quarto for managers",
+    "section": "Template based-reports",
+    "text": "Template based-reports\n\n---\ntitle:\"NHS Workforce Statistics for `r params$ics_name`\"\nsubtitle:\"Data for `r params$month_year`\"\nauthor:\"Maria Garcia\"\ndate:\"2023-09-28\"\nparams:\n  ics_name:\"North East and North Cumbria\"\n  month_year:\"April 2023\"\n---"
+  },
+  {
+    "objectID": "slides/index.html#read-in-the-data",
+    "href": "slides/index.html#read-in-the-data",
+    "title": "Quarto for managers",
+    "section": "Read in the data",
+    "text": "Read in the data\n\n  filename\n= glue(\n  \"NHS Workforce Statistics, {params$month_year} England and Organisation.xlsx\"\n)"
+  },
+  {
+    "objectID": "slides/index.html#clean-the-data",
+    "href": "slides/index.html#clean-the-data",
+    "title": "Quarto for managers",
+    "section": "Clean the data",
+    "text": "Clean the data\n\nstaff_group =\n  staff_group |&gt;\n  filter(`ICS name` == params$ics_name) |&gt;\n  select(\n    `Organisation name`,\n    `Total`,\n    `HCHS Doctors`,\n    `Nurses & health visitors`,\n    `Midwives`,\n    `Ambulance staff`\n  )"
+  },
+  {
+    "objectID": "slides/index.html#add-insight",
+    "href": "slides/index.html#add-insight",
+    "title": "Quarto for managers",
+    "section": "Add insight",
+    "text": "Add insight\n\nThe table below shows the total number of doctors and nurses for each organisation within `r params$ics_name`. We can see that the organisation with the most midwives is the `r pull(max_midwives, \"Organisation name\")` with `r round(max_midwives$Midwives)` staff."
+  },
+  {
+    "objectID": "slides/index.html#re-run-next-month",
+    "href": "slides/index.html#re-run-next-month",
+    "title": "Quarto for managers",
+    "section": "Re-run next month",
+    "text": "Re-run next month\n\n---\ntitle: \"NHS Workforce Statistics for `r params$ics_name`\"\nsubtitle: \"Data for `r params$month_year`\"\nauthor: \"Maria Garcia\"\ndate: \"2023-09-28\"\nparams:\n  ics_name: \"North East and North Cumbria\"\n  month_year: \"May 2023\""
+  },
+  {
+    "objectID": "slides/index.html#report-a-different-region",
+    "href": "slides/index.html#report-a-different-region",
+    "title": "Quarto for managers",
+    "section": "Report a different region",
+    "text": "Report a different region\n\n---\ntitle: \"NHS Workforce Statistics for `r params$ics_name`\"\nsubtitle: \"Data for `r params$month_year`\"\nauthor: \"Maria Garcia\"\ndate: \"2023-09-28\"\nparams:\n  ics_name: \"Lancashire and South Cumbria\"\n  month_year: \"May 2023\""
+  },
+  {
+    "objectID": "slides/index.html#your-turn-parameters",
+    "href": "slides/index.html#your-turn-parameters",
+    "title": "Quarto for managers",
+    "section": "👩‍💻 Your turn: Parameters",
+    "text": "👩‍💻 Your turn: Parameters\n\nOpen binder   \nOpen exercise-3/example-report.qmd\nChange month_year: July 2025 to June 2025 and re-render\nChange ics_name: \"North East and North Cumbria\" to another ICS"
+  },
+  {
+    "objectID": "slides/index.html#maria-is-happy",
+    "href": "slides/index.html#maria-is-happy",
+    "title": "Quarto for managers",
+    "section": "Maria is happy",
+    "text": "Maria is happy\n\n\n\nMore reproducible workflow\nFewer mistakes\nSpends less time formatting the reports manually\nSpends more time adding insight"
+  }
+]
