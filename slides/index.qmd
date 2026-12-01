@@ -2,7 +2,7 @@
 title: Intro to Quarto
 subtitle: The magic of automatic reporting ✨ 
 author: Adopted from Rhian Davies, lightly modified by Jacob Armitage
-format: 
+format:
   revealjs: 
     self-contained: true
 execute:

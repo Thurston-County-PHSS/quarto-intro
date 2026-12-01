@@ -14,7 +14,7 @@ website:
       - icon: github
         menu:
           - text: Source Code
-            href:  https://thurston-county-phss.github.io/quarto-intro
+            href:  https://github.com/Thurston-County-PHSS/quarto-intro/tree/main
   page-footer:
     center: |
       Orginally Developed by <a href="https://rhian.rbind.io/">Rhian Davies</a> 🌱. Built with <a href="https://quarto.org/">Quarto</a> 💜.
