@@ -1,14 +1,13 @@
 ---
-title: Quarto for managers
+title: Intro to Quarto
 subtitle: The magic of automatic reporting ✨ 
-author: Rhian Davies
+author: Adopted from Rhian Davies, lightly modified by Jacob Armitage
 format: 
   revealjs: 
     self-contained: true
 execute:
     echo: true
     eval: false
-footer: "{{< fa brands github >}} {{< fa brands bluesky >}} {{< fa brands mastodon >}} {{< fa brands linkedin >}} [@statsRhian](https://bsky.app/profile/statsrhian.bsky.social) &nbsp; {{< fa laptop-code >}} [statsrhian.github.io/quarto-for-managers](https://statsrhian.github.io/quarto-for-managers)"
 ---
 
 ## Meet Maria

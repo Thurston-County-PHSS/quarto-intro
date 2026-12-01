@@ -7,4 +7,4 @@ title: "👩‍🏫 Slides"
 <iframe src="slides/index.html" width="100%" height = "400px"></iframe>
 </p>
 
-🔍 View [full-size](https://statsrhian.github.io/quarto-for-managers/slides/index.html)
+🔍 View [full-size](https://thurston-county-phss.github.io/quarto-intro/slides/index.html)
